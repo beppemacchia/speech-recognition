@@ -1,6 +1,6 @@
 {
   "name": "@capacitor-community/speech-recognition",
-  "version": "8.0.0",
+  "version": "8.0.1",
   "description": "A plugin for speech recognition (Native for iOS, VOSK for Android)",
   "main": "dist/plugin.cjs.js",
   "module": "dist/esm/index.js",
