@@ -52,7 +52,7 @@ dependencies {
     implementation project(':capacitor-android')
 
     // Vosk implementation
-    implementation 'com.alphacephei:vosk-android:0.3.47'
+    implementation 'com.alphacephei:vosk-android:0.3.75'
 
     implementation "androidx.appcompat:appcompat:$androidxAppCompatVersion"
     testImplementation "junit:junit:$junitVersion"
